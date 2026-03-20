@@ -2,7 +2,7 @@ import React from 'react';
 import { BookOpen, Search, Menu, User } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-export default function Navbar() {
+export default function Navbar({ toggleSidebar }) {
   return (
     <nav className="sticky top-0 z-50 w-full border-b border-[#5D7B50]/10 bg-[#FAFAF5]/80 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
@@ -33,7 +33,10 @@ export default function Navbar() {
           <button className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#5D7B50]/10 text-[#5D7B50] hover:bg-[#5D7B50]/20 transition-colors">
             <User size={22} />
           </button>
-          <button className="md:hidden text-[#5D7B50]">
+          <button 
+            onClick={toggleSidebar}
+            className="lg:hidden text-[#5D7B50] p-2 hover:bg-[#5D7B50]/10 rounded-xl transition-colors"
+          >
             <Menu size={28} />
           </button>
         </div>
