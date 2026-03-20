@@ -1,0 +1,302 @@
+{
+  "7-1": {
+    "fullDescription": "認識正負數與數線，了解整數的加減乘除運算規律。",
+    "quiz": [
+      { "question": "-5 + (-8) = ?", "options": ["-3", "3", "-13", "13"], "answer": 2 },
+      { "question": "若 |x| = 10，則 x 可能為？", "options": ["10", "-10", "10 或 -10", "0"], "answer": 2 },
+      { "question": "(-2) × (-3) × (-4) = ?", "options": ["24", "-24", "12", "-12"], "answer": 1 },
+      { "question": "在數線上，-5 位於原點的哪一側？", "options": ["右側", "左側", "上方", "下方"], "answer": 1 },
+      { "question": "(-15) ÷ 3 = ?", "options": ["5", "-5", "3", "-3"], "answer": 1 },
+      { "question": "比 -3 大 5 的數是？", "options": ["-8", "2", "8", "-2"], "answer": 1 },
+      { "question": "下列何者為最小的正整數？", "options": ["0", "1", "-1", "2"], "answer": 1 },
+      { "question": "(-10) - (-4) = ?", "options": ["-14", "6", "-6", "14"], "answer": 2 },
+      { "question": "絕對值相等的兩個數，它們的關係是？", "options": ["相等", "互為相反數", "相等或互為相反數", "無法判斷"], "answer": 2 },
+      { "question": "0 的相反數是？", "options": ["0", "1", "-1", "沒有相反數"], "answer": 0 }
+    ]
+  },
+  "7-2": {
+    "fullDescription": "掌握分數運算與指數律，學習科學記號。",
+    "quiz": [
+      { "question": "2⁵ = ?", "options": ["10", "16", "32", "64"], "answer": 2 },
+      { "question": "1/2 + 1/3 = ?", "options": ["2/5", "5/6", "1/6", "1/5"], "answer": 1 },
+      { "question": "1.23 × 10⁴ = ?", "options": ["123", "1230", "12300", "0.00123"], "answer": 2 },
+      { "question": "(2²)³ = ?", "options": ["2⁵", "2⁶", "2⁸", "2⁹"], "answer": 1 },
+      { "question": "10的-1次方是？", "options": ["-10", "0.1", "1", "0"], "answer": 1 },
+      { "question": "3/4 ÷ 1/2 = ?", "options": ["3/8", "3/2", "3", "1/4"], "answer": 1 },
+      { "question": "a⁰ (a≠0) 等於多少？", "options": ["0", "1", "a", "無法判定"], "answer": 1 },
+      { "question": "若 0.0005 用科學記記號表示為 5 × 10ⁿ，n = ?", "options": ["-3", "3", "-4", "4"], "answer": 2 },
+      { "question": "(-1)的101次方是？", "options": ["1", "-1", "101", "-101"], "answer": 1 },
+      { "question": "3/5 的倒數是？", "options": ["-3/5", "5/3", "1.5", "-5/3"], "answer": 1 }
+    ]
+  },
+  "7-3": {
+    "fullDescription": "學習一元一次方程式的解法。",
+    "quiz": [
+      { "question": "2x = 10, x = ?", "options": ["2", "5", "10", "20"], "answer": 1 },
+      { "question": "3x + 1 = 7, x = ?", "options": ["2", "3", "4", "6"], "answer": 0 },
+      { "question": "5 - x = 2, x = ?", "options": ["7", "3", "-3", "1"], "answer": 1 },
+      { "question": "1/2 x = 4, x = ?", "options": ["2", "4", "8", "6"], "answer": 2 },
+      { "question": "x + 3 = -2, x = ?", "options": ["-5", "1", "5", "-1"], "answer": 0 },
+      { "question": "2(x - 1) = 4, x = ?", "options": ["2", "3", "4", "5"], "answer": 1 },
+      { "question": "x/3 + 2 = 5, x = ?", "options": ["9", "3", "1", "15"], "answer": 0 },
+      { "question": "x - 5 = -5, x = ?", "options": ["0", "5", "-10", "10"], "answer": 0 },
+      { "question": "當 x = 2 時，3x - 4 的值是？", "options": ["1", "2", "3", "4"], "answer": 1 },
+      { "question": "若 x+x = 10，則 x = ?", "options": ["5", "2", "10", "1"], "answer": 0 }
+    ]
+  },
+  "7-4": {
+    "fullDescription": "認識座標平面與二元一次聯立方程式。",
+    "quiz": [
+      { "question": "點 (-2, 5) 位於第幾象限？", "options": ["一", "二", "三", "四"], "answer": 1 },
+      { "question": "x 軸與 y 軸的交點稱為？", "options": ["中點", "頂點", "原點", "平角"], "answer": 2 },
+      { "question": "解聯立方程：x+y=5, x-y=1。x=?", "options": ["2", "3", "4", "1"], "answer": 1 },
+      { "question": "y 軸上的點，其 x 座標必為？", "options": ["0", "1", "任意數", "不存在"], "answer": 0 },
+      { "question": "點 (3, 0) 位在？", "options": ["x 軸上", "y 軸上", "第一象限", "第四象限"], "answer": 0 },
+      { "question": "二元一次方程式 2x + y = 6 的圖形是？", "options": ["圓形", "拋物線", "直線", "點"], "answer": 2 },
+      { "question": "若點 (k, 2) 在 y 軸上，則 k = ?", "options": ["2", "0", "-2", "1"], "answer": 1 },
+      { "question": "解聯立：2x+y=4, x+y=3。y=?", "options": ["1", "2", "3", "4"], "answer": 1 },
+      { "question": "點 (4, -2) 距離 x 軸多遠？", "options": ["4 單位", "2 單位", "-2 單位", "6 單位"], "answer": 1 },
+      { "question": "通過 (0,0) 的直線方程通常形式為？", "options": ["y = kx", "y = x+k", "x = k", "y = k"], "answer": 0 }
+    ]
+  },
+  "7-5": {
+    "fullDescription": "理解比與比例式。",
+    "quiz": [
+      { "question": "3:5 的比值是？", "options": ["3", "5", "0.6", "1.6"], "answer": 2 },
+      { "question": "若 2:5 = 4:x，則 x = ?", "options": ["7", "10", "15", "8"], "answer": 1 },
+      { "question": "正比關係的圖形會通過？", "options": ["(1,1)", "原點", "(0,1)", "任意點"], "answer": 1 },
+      { "question": "若 xy = 12 且為常數，則 x 與 y 成？", "options": ["正比", "反比", "等比", "無關"], "answer": 1 },
+      { "question": "1:2 且 2:x 為連比，若 1:2:3，則 x = ?", "options": ["3", "4", "6", "1"], "answer": 0 },
+      { "question": "等體積下，質量與密度成？", "options": ["正比", "反比", "無關", "平方比"], "answer": 0 },
+      { "question": "若 a:b = 2:3，則 3a = ?", "options": ["2b", "3b", "6b", "a=b"], "answer": 0 },
+      { "question": "一個圓的周長與直徑成？", "options": ["正比", "反比", "無關", "平方正比"], "answer": 0 },
+      { "question": "1/2 : 1/3 的最簡整數比是？", "options": ["2:3", "3:2", "1:6", "6:1"], "answer": 1 },
+      { "question": "若買 x 斤水果花 y 元，單價固定，y 與 x 成？", "options": ["正比", "反比", "無法判斷", "等值"], "answer": 0 }
+    ]
+  },
+  "7-6": {
+    "fullDescription": "一元一次不等式。",
+    "quiz": [
+      { "question": "若 x-3 > 5，則 x 的範圍是？", "options": ["x > 8", "x < 8", "x > 2", "x < 2"], "answer": 0 },
+      { "question": "若 -3x < 6，則？", "options": ["x < -2", "x > -2", "x < 2", "x > 2"], "answer": 1 },
+      { "question": "空心圓圈表示數線上的點？", "options": ["包含", "不包含", "正數", "負數"], "answer": 1 },
+      { "question": "x <= 5 表示 x 可能是？", "options": ["5", "6", "7", "都不行"], "answer": 0 },
+      { "question": "下列何者是不等式 2x + 1 >= 5 的解？", "options": ["1", "0", "2", "-1"], "answer": 2 },
+      { "question": "同加一個負數，不等號？", "options": ["變向", "不變向", "變號", "消失"], "answer": 1 },
+      { "question": "比 x 小 7 的數不超過 10，列式為？", "options": ["x-7 < 10", "x-7 <= 10", "x-7 > 10", "x+7 <= 10"], "answer": 1 },
+      { "question": "0 < x < 3，x 可能是？", "options": ["0", "3", "1.5", "4"], "answer": 2 },
+      { "question": "不等式 -x > -5 的解為？", "options": ["x > 5", "x < 5", "x > -5", "x < -5"], "answer": 1 },
+      { "question": "5 >= 5 是否成立？", "options": ["是", "否", "無法判定", "不一定"], "answer": 0 }
+    ]
+  },
+  "8-1": {
+    "fullDescription": "乘法公式與多項式。",
+    "quiz": [
+      { "question": "(a+b)² = ?", "options": ["a²+b²", "a²+2ab+b²", "a²-2ab+b²", "2a+2b"], "answer": 1 },
+      { "question": "(x+2)(x-2) = ?", "options": ["x²-4", "x²+4", "x²-2x+4", "x²-4x-4"], "answer": 0 },
+      { "question": "多項式 3x² + 5x - 2 的次數是？", "options": ["1", "2", "3", "0"], "answer": 1 },
+      { "question": "(x+3)² 展開後 x 項係數為？", "options": ["3", "6", "9", "1"], "answer": 1 },
+      { "question": "99² 利用公式計算最快的方法是？", "options": ["(100-1)²", "(90+9)²", "99x99", "(98+1)²"], "answer": 0 },
+      { "question": "(2x+1) + (x-2) = ?", "options": ["3x-1", "3x+1", "x-1", "3x-3"], "answer": 0 },
+      { "question": "常數多項式的次數是？", "options": ["1", "0", "x", "不存在"], "answer": 1 },
+      { "question": "(x-5)² = ?", "options": ["x²-25", "x²+25", "x²-10x+25", "x²-5x+25"], "answer": 2 },
+      { "question": "(x+1)(x+2) = ?", "options": ["x²+3x+2", "x²+2x+1", "x²+x+2", "2x+3"], "answer": 0 },
+      { "question": "多項式相乘，最高次項次數等於？", "options": ["次數之和", "次數之積", "較大者", "不一定"], "answer": 0 }
+    ]
+  },
+  "8-2": {
+    "fullDescription": "平方根與勾股定理。",
+    "quiz": [
+      { "question": "√16 = ?", "options": ["4", "-4", "±4", "8"], "answer": 0 },
+      { "question": "勾股定理公式為？", "options": ["a+b=c", "a²+b²=c²", "ab=c", "a²+b²=c"], "answer": 1 },
+      { "question": "兩股為 5, 12，則斜邊為？", "options": ["13", "17", "15", "169"], "answer": 0 },
+      { "question": "下列何者為無理數？", "options": ["√4", "√9", "√2", "0.5"], "answer": 2 },
+      { "question": "√(-3)² = ?", "options": ["3", "-3", "9", "-9"], "answer": 0 },
+      { "question": "直角三角形中最長的一邊是？", "options": ["股", "斜邊", "高", "底"], "answer": 1 },
+      { "question": "√2 的近似值約為？", "options": ["1.414", "1.732", "2.236", "3.14"], "answer": 0 },
+      { "question": "(3, 4, 5) 是否為勾股數？", "options": ["是", "否", "視角而定", "無法判定"], "answer": 0 },
+      { "question": "若 c=10, a=6，則另一股 b = ?", "options": ["4", "8", "64", "16"], "answer": 1 },
+      { "question": "√100 + √25 = ?", "options": ["√125", "15", "125", "10.5"], "answer": 1 }
+    ]
+  },
+  "8-3": {
+    "fullDescription": "因式分解。",
+    "quiz": [
+      { "question": "x² - 9 分解為？", "options": ["(x-3)²", "(x+3)(x-3)", "(x+9)(x-9)", "x(x-9)"], "answer": 1 },
+      { "question": "x² + 4x + 4 分解為？", "options": ["(x+2)²", "(x+4)²", "(x+2)(x+1)", "x(x+4)+4"], "answer": 0 },
+      { "question": "提公因式：3x + 6 = ?", "options": ["3(x+2)", "6(x+1)", "3x(1+2)", "9x"], "answer": 0 },
+      { "question": "x² + 5x + 6 = ?", "options": ["(x+1)(x+5)", "(x+2)(x+3)", "(x-2)(x-3)", "(x+6)(x+1)"], "answer": 1 },
+      { "question": "下列何者為 x² - x 的因式？", "options": ["x+1", "x", "x-2", "x+x"], "answer": 1 },
+      { "question": "十字相乘法主要用於分解幾次式？", "options": ["一次", "二次", "三次", "任何"], "answer": 1 },
+      { "question": "x² - 2x + 1 = ?", "options": ["(x-1)²", "(x+1)²", "(x-1)(x+1)", "x-1"], "answer": 0 },
+      { "question": "ax + ay + bx + by = ?", "options": ["(a+b)(x+y)", "(a+x)(b+y)", "(ab)(xy)", "a+b+x+y"], "answer": 0 },
+      { "question": "若 x-2 為整式因式，則當 x=2 時值為？", "options": ["0", "2", "-2", "1"], "answer": 0 },
+      { "question": "因式分解是展開的？", "options": ["逆運算", "同義詞", "乘法", "加法"], "answer": 0 }
+    ]
+  },
+  "8-4": {
+    "fullDescription": "一元二次方程式。",
+    "quiz": [
+      { "question": "解 x² = 25", "options": ["5", "-5", "±5", "50"], "answer": 2 },
+      { "question": "一元二次方程式公式解中，判別式為？", "options": ["b-4ac", "b²-4ac", "b²+4ac", "√b-4ac"], "answer": 1 },
+      { "question": "若判別式 > 0，則方程式有？", "options": ["兩相異實根", "兩重根", "無實根", "一根"], "answer": 0 },
+      { "question": "解 (x-3)(x+2) = 0", "options": ["3, 2", "-3, 2", "3, -2", "-3, -2"], "answer": 2 },
+      { "question": "x² - 2x + 1 = 0 的根為？", "options": ["1", "-1", "±1", "0"], "answer": 0 },
+      { "question": "解 x² - 5x + 6 = 0", "options": ["2,3", "-2,-3", "1,6", "2,-3"], "answer": 0 },
+      { "question": "將 x² + 6x 配方成完全平方式需加？", "options": ["6", "9", "36", "3"], "answer": 1 },
+      { "question": "若方程有一根為 0，則常數項 c = ?", "options": ["0", "1", "任意數", "不存在"], "answer": 0 },
+      { "question": "解 x² + x = 0", "options": ["0, 1", "0, -1", "1, -1", "0"], "answer": 1 },
+      { "question": "二根之和公式為？", "options": ["-b/a", "c/a", "b/2a", "-c/a"], "answer": 0 }
+    ]
+  },
+  "8-5": {
+    "fullDescription": "數列與級數。",
+    "quiz": [
+      { "question": "等差數列 2, 5, 8... 的公差 d = ?", "options": ["2", "3", "5", "1"], "answer": 1 },
+      { "question": "等差數列第 n 項公式為？", "options": ["a+(n-1)d", "a+nd", "a-d", "n*a"], "answer": 0 },
+      { "question": "數列 10, 7, 4... 的第 4 項是？", "options": ["1", "0", "0.5", "-1"], "answer": 0 },
+      { "question": "1+2+3...+10 = ?", "options": ["45", "55", "50", "100"], "answer": 1 },
+      { "question": "首項 2，公差 2，前 5 項和 = ?", "options": ["10", "20", "30", "15"], "answer": 2 },
+      { "question": "若數列公差為 0，則為？", "options": ["等差數列", "常數數列", "兩者皆是", "都不是"], "answer": 2 },
+      { "question": "等差中項公式：x, A, y 成等差，則 A = ?", "options": ["(x+y)/2", "xy", "x-y", "√(xy)"], "answer": 0 },
+      { "question": "等差級數前 n 項和公式 Sₙ = ?", "options": ["n(a₁+aₙ)/2", "a₁+aₙ", "n(a₁-aₙ)", "n*d"], "answer": 0 },
+      { "question": "數列 1, 4, 9, 16... 的規律是？", "options": ["等差", "n 的平方", "n 的立方", "等比"], "answer": 1 },
+      { "question": "若 a₁=5, d=-2，則 a₁₀ = ?", "options": ["-15", "-13", "-18", "25"], "answer": 1 }
+    ]
+  },
+  "8-6": {
+    "fullDescription": "幾何圖形與全等。",
+    "quiz": [
+      { "question": "SSS 全等是指？", "options": ["三邊相等", "三角相等", "兩邊一角", "以上皆非"], "answer": 0 },
+      { "question": "下列哪種情況不能判定全等？", "options": ["SAS", "AAS", "SSA", "ASA"], "answer": 2 },
+      { "question": "RHS 全等適用於？", "options": ["等腰三角形", "直角三角形", "等邊三角形", "銳角三角形"], "answer": 1 },
+      { "question": "作一角平分線通常使用？", "options": ["量角器", "尺規作圖", "直覺", "計算"], "answer": 1 },
+      { "question": "全等圖形的面積？", "options": ["相等", "不相等", "視情況", "一倍"], "answer": 0 },
+      { "question": "AAA 只能判定圖形？", "options": ["全等", "相似", "等積", "對稱"], "answer": 1 },
+      { "question": "中垂線上任一點到兩端點距離？", "options": ["相等", "兩倍", "垂直", "平行"], "answer": 0 },
+      { "question": "角平分線上任一點到兩邊距離？", "options": ["相等", "垂直", "兩倍", "不一定"], "answer": 0 },
+      { "question": "對頂角？", "options": ["相等", "互補", "互餘", "不一定"], "answer": 0 },
+      { "question": "兩點之間最短的距離是？", "options": ["曲線", "折線", "直線段", "圓弧"], "answer": 2 }
+    ]
+  },
+  "8-7": {
+    "fullDescription": "三角形的性質。",
+    "quiz": [
+      { "question": "三角形內角和等於？", "options": ["90", "180", "360", "270"], "answer": 1 },
+      { "question": "外角等於兩不相鄰內角之？", "options": ["和", "差", "積", "商"], "answer": 0 },
+      { "question": "等腰三角形的兩個底角？", "options": ["相等", "互補", "不相等", "隨意"], "answer": 0 },
+      { "question": "大邊對？", "options": ["大角", "小角", "直角", "鈍角"], "answer": 0 },
+      { "question": "三角形任兩邊之和大於？", "options": ["第一邊", "第二邊", "第三邊", "皆非"], "answer": 2 },
+      { "question": "直角三角形斜邊中點到三頂點距離？", "options": ["相等", "不相等", "垂直", "為 0"], "answer": 0 },
+      { "question": "若一三角形三邊長為 6, 6, 6，則為？", "options": ["等腰", "等邊", "直角", "鈍角"], "answer": 1 },
+      { "question": "三角形的外角和等於？", "options": ["180", "360", "540", "720"], "answer": 1 },
+      { "question": "已知兩角為 50, 60，則第三角為？", "options": ["70", "80", "90", "100"], "answer": 0 },
+      { "question": "三角形中最多有幾個鈍角？", "options": ["0", "1", "2", "3"], "answer": 1 }
+    ]
+  },
+  "8-8": {
+    "fullDescription": "平行與四邊形。",
+    "quiz": [
+      { "question": "平行線間的距離？", "options": ["相等", "漸增", "漸減", "為 0"], "answer": 0 },
+      { "question": "內錯角相等，則兩線？", "options": ["垂直", "平行", "重合", "不相交"], "answer": 1 },
+      { "question": "平行四邊形對角？", "options": ["相等", "互補", "不相等", "互餘"], "answer": 0 },
+      { "question": "菱形的四邊？", "options": ["相等", "平行", "垂直", "都不對"], "answer": 0 },
+      { "question": "矩形的四個角都是？", "options": ["銳角", "直角", "鈍角", "平角"], "answer": 1 },
+      { "question": "梯形的一組對邊？", "options": ["平行", "相等", "垂直", "重合"], "answer": 0 },
+      { "question": "菱形的對角線互相？", "options": ["垂直平分", "平行", "相等", "不平分"], "answer": 0 },
+      { "question": "正方形既是矩形也是？", "options": ["三角形", "菱形", "梯形", "圓形"], "answer": 1 },
+      { "question": "平行線被截，同側內角？", "options": ["相等", "互補", "互餘", "為零"], "answer": 1 },
+      { "question": "四邊形內角和為？", "options": ["180", "360", "720", "540"], "answer": 1 }
+    ]
+  },
+  "9-1": {
+    "fullDescription": "相似形。",
+    "quiz": [
+      { "question": "相似三角形對應邊？", "options": ["相等", "成比例", "垂直", "平行"], "answer": 1 },
+      { "question": "相似比為 1:2，則面積比為？", "options": ["1:2", "1:4", "1:8", "2:1"], "answer": 1 },
+      { "question": "AA 相似是指？", "options": ["兩角對應相等", "兩邊對應相等", "一角一邊", "全等"], "answer": 0 },
+      { "question": "相似多邊形對應角？", "options": ["相等", "成比例", "互補", "隨意"], "answer": 0 },
+      { "question": "地圖比例尺 1:1000，圖上 1cm 代表實際？", "options": ["1m", "10m", "100m", "1km"], "answer": 1 },
+      { "question": "相似比為 k，則周長比為？", "options": ["k", "k²", "√k", "2k"], "answer": 0 },
+      { "question": "平行底線的直線截三角形，其兩小三角形？", "options": ["全等", "相似", "等積", "無關"], "answer": 1 },
+      { "question": "SAS 相似需兩邊成比例且？", "options": ["夾角相等", "任一角相等", "第三邊相等", "面積相等"], "answer": 0 },
+      { "question": "兩個正方形一定？", "options": ["全等", "相似", "等積", "都不對"], "answer": 1 },
+      { "question": "投影長度與物體高度成？", "options": ["正比", "反比", "平方比", "無關"], "answer": 0 }
+    ]
+  },
+  "9-2": {
+    "fullDescription": "圓形。",
+    "quiz": [
+      { "question": "圓周率 π 約等於？", "options": ["3.14", "3.1416", "22/7", "以上皆是"], "answer": 3 },
+      { "question": "圓心角與所對弧的度數？", "options": ["相等", "兩倍", "一半", "無關"], "answer": 0 },
+      { "question": "圓周角是同弧所對圓心角的？", "options": ["一半", "兩倍", "相等", "1/4"], "answer": 0 },
+      { "question": "切線與過切點的半徑？", "options": ["平行", "垂直", "重合", "相交於圓心"], "answer": 1 },
+      { "question": "圓內接四邊形對角？", "options": ["相等", "互補", "互餘", "垂直"], "answer": 1 },
+      { "question": "弦心距越短，弦越？", "options": ["短", "長", "不變", "接近切線"], "answer": 1 },
+      { "question": "直徑所對的圓周角是？", "options": ["45", "90", "180", "60"], "answer": 1 },
+      { "question": "半徑 5，則圓面積為？", "options": ["10π", "25π", "100π", "5π"], "answer": 1 },
+      { "question": "同圓中，相等的弧所對的弦？", "options": ["相等", "不相等", "垂直", "平行"], "answer": 0 },
+      { "question": "圓外一點到圓的最短距離在？", "options": ["連心線上", "切線上", "不存在", "隨機"], "answer": 0 }
+    ]
+  },
+  "9-3": {
+    "fullDescription": "三心與證明。",
+    "quiz": [
+      { "question": "外心是哪三線的交點？", "options": ["角平分線", "垂直平分線", "中線", "高"], "answer": 1 },
+      { "question": "重心將中線分成比？", "options": ["1:1", "2:1", "3:1", "1:2"], "answer": 1 },
+      { "question": "內心到三角形三邊距離？", "options": ["相等", "垂直", "成比例", "為 0"], "answer": 0 },
+      { "question": "直角三角形的外心在？", "options": ["內部", "外部", "斜邊中點", "頂點"], "answer": 2 },
+      { "question": "鈍角三角形的外心在？", "options": ["內部", "外部", "邊上", "圓心"], "answer": 1 },
+      { "question": "等邊三角形的三心？", "options": ["重合", "不重合", "互相垂直", "不存在"], "answer": 0 },
+      { "question": "推理證明的第一步通常是？", "options": ["寫結果", "列已知條件", "畫圖", "寫證明過程"], "answer": 1 },
+      { "question": "Q.E.D. 代表？", "options": ["證明完畢", "開始證明", "錯誤", "不確定"], "answer": 0 },
+      { "question": "內心是三角形哪個圓的圓心？", "options": ["外接圓", "內切圓", "旁切圓", "等積圓"], "answer": 1 },
+      { "question": "重心坐標是三頂點坐標之？", "options": ["和", "平均", "積", "差"], "answer": 1 }
+    ]
+  },
+  "9-4": {
+    "fullDescription": "二次函數。",
+    "quiz": [
+      { "question": "y = x² 圖形的頂點在？", "options": ["(0,0)", "(1,1)", "(0,1)", "(1,0)"], "answer": 0 },
+      { "question": "y = -x² 的開口？", "options": ["向上", "向下", "向左", "向右"], "answer": 1 },
+      { "question": "二次函數 y = ax² + k，k 決定？", "options": ["開口大小", "上下平移", "左右平移", "顏色"], "answer": 1 },
+      { "question": "y = (x-2)² 的頂點？", "options": ["(2,0)", "(-2,0)", "(0,2)", "(0,-2)"], "answer": 0 },
+      { "question": "拋物線的對稱軸是一條？", "options": ["水平線", "鉛垂線", "斜線", "曲線"], "answer": 1 },
+      { "question": "若 a > 0，則函數有？", "options": ["最大值", "最小值", "無極值", "零值"], "answer": 1 },
+      { "question": "y = a(x-h)² + k 的頂點座標？", "options": ["(h,k)", "(-h,k)", "(h,-k)", "(k,h)"], "answer": 0 },
+      { "question": "a 的絕對值越大，圖形越？", "options": ["狹窄", "寬闊", "高", "低"], "answer": 0 },
+      { "question": "y = x² + 1 與 x 軸交點數？", "options": ["0", "1", "2", "無限"], "answer": 0 },
+      { "question": "拋物線與對稱軸的交點稱為？", "options": ["中心", "頂點", "焦點", "零點"], "answer": 1 }
+    ]
+  },
+  "9-5": {
+    "fullDescription": "統計與機率。",
+    "quiz": [
+      { "question": "算術平均數是總和除以？", "options": ["個數", "最大值", "最小值", "2"], "answer": 0 },
+      { "question": "資料中出現次數最多的數稱為？", "options": ["平均數", "中位數", "眾數", "極差"], "answer": 2 },
+      { "question": "機率的值範圍在？", "options": ["0 到 100", "0 到 1", "-1 到 1", "任意"], "answer": 1 },
+      { "question": "丟硬幣正面朝上的機率約為？", "options": ["1", "0", "0.5", "0.1"], "answer": 2 },
+      { "question": "必然事件的機率是？", "options": ["1", "0", "0.5", "100"], "answer": 0 },
+      { "question": "全距是最大值與最小值的？", "options": ["和", "差", "積", "商"], "answer": 1 },
+      { "question": "將資料排序後中間的數是？", "options": ["平均數", "中位數", "眾數", "四分位數"], "answer": 1 },
+      { "question": "盒狀圖無法直接看出資料的？", "options": ["最大值", "平均值", "中位數", "最小值"], "answer": 1 },
+      { "question": "圓形圖（扇形圖）適合顯示資料的？", "options": ["趨勢", "百分比", "離散度", "總數"], "answer": 1 },
+      { "question": "互斥事件的機率之和等於？", "options": ["1", "聯集機率", "0", "乘積"], "answer": 1 }
+    ]
+  },
+  "9-6": {
+    "fullDescription": "立體圖形。",
+    "quiz": [
+      { "question": "圓柱的體積公式？", "options": ["底面積*高", "2πr", "πrh", "1/3*底面積*高"], "answer": 0 },
+      { "question": "角錐的體積是同底同高角柱的？", "options": ["1/2", "1/3", "1/4", "相等"], "answer": 1 },
+      { "question": "長方體有幾個面？", "options": ["4", "6", "8", "12"], "answer": 1 },
+      { "question": "球體的表面積公式？", "options": ["πr²", "4πr²", "4/3πr³", "2πr"], "answer": 1 },
+      { "question": "正方體邊長 a，體積為？", "options": ["a²", "a³", "6a²", "3a"], "answer": 1 },
+      { "question": "圓錐的展開圖側面是個？", "options": ["圓形", "三角形", "扇形", "梯形"], "answer": 2 },
+      { "question": "歐拉公式：V - E + F = ?", "options": ["0", "1", "2", "3"], "answer": 2 },
+      { "question": "直角三角形以一邊為軸旋轉可得？", "options": ["圓柱", "圓錐", "球體", "稜錐"], "answer": 1 },
+      { "question": "立體圖形從正上方看到的圖稱為？", "options": ["前視圖", "俯視圖", "側視圖", "仰視圖"], "answer": 1 },
+      { "question": "表面積是指所有面的面積？", "options": ["之和", "之積", "之差", "之平均"], "answer": 0 }
+    ]
+  }
+}

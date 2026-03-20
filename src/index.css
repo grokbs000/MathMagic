@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Mali:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ghibli-cream: #FAFAF5;
+  --ghibli-green: #5D7B50;
+  --ghibli-blue: #8BB9D9;
+  --ghibli-amber: #E6CC88;
+  --ghibli-clay: #A67C52;
+  --ghibli-text: #2D362E;
+  --ghibli-text-light: #5A6A5C;
+}
+
+@layer base {
+  body {
+    @apply bg-[#FAFAF5] text-[#2D362E] antialiased;
+    font-family: 'Zen Maru Gothic', sans-serif;
+    background-image: 
+      radial-gradient(at 100% 0%, rgba(139, 185, 217, 0.1) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(93, 123, 80, 0.05) 0px, transparent 50%);
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Mali', cursive;
+  }
+}
+
+@layer components {
+  .ghibli-card {
+    @apply bg-white/80 backdrop-blur-sm border-2 border-[#5D7B50]/10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-[2rem] transition-all duration-300;
+  }
+  
+  .ghibli-card:hover {
+    @apply transform -translate-y-1 shadow-[0_20px_40px_rgb(93,123,80,0.1)];
+  }
+
+  .btn-ghibli {
+    @apply px-8 py-3 bg-[#5D7B50] hover:bg-[#4A6340] text-white rounded-2xl font-bold transition-all shadow-md active:scale-95 flex items-center gap-2;
+    font-family: 'Mali', cursive;
+  }
+
+  .ghibli-gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-[#5D7B50] to-[#8BB9D9];
+  }
+
+  .nav-item {
+    @apply flex items-center gap-3 px-6 py-4 rounded-2xl transition-all font-medium text-[#5A6A5C] hover:bg-[#5D7B50]/10 hover:text-[#5D7B50];
+  }
+
+  .nav-item.active {
+    @apply bg-[#5D7B50] text-white shadow-lg;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-[#FAFAF5];
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-[#5D7B50]/30 rounded-full border-4 border-[#FAFAF5] hover:bg-[#5D7B50]/50;
+}
+
+/* KaTeX Overrides */
+.katex {
+  font-size: 1.15em !important;
+  color: #2D362E !important;
+}
