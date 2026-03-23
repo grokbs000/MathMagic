@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, CheckCircle2, XCircle, Trophy, RefreshCw } from 'lucide-react';
+import { X, CheckCircle2, XCircle, Trophy, RefreshCw, ArrowRight, Lightbulb } from 'lucide-react';
 import confetti from 'canvas-confetti';
 
 export default function QuizModal({ isOpen, onClose, quizData, chapterTitle }) {
@@ -19,19 +19,20 @@ export default function QuizModal({ isOpen, onClose, quizData, chapterTitle }) {
     const correct = index === quizData[currentQuestion].answer;
     setIsCorrect(correct);
     if (correct) setScore(score + 1);
+  };
 
-    setTimeout(() => {
-      if (currentQuestion < quizData.length - 1) {
-        setCurrentQuestion(currentQuestion + 1);
-        setSelectedOption(null);
-        setIsCorrect(null);
-      } else {
-        setShowResult(true);
-        if (score + (correct ? 1 : 0) === quizData.length) {
-          confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
-        }
+  const handleNext = () => {
+    if (currentQuestion < quizData.length - 1) {
+      setCurrentQuestion(currentQuestion + 1);
+      setSelectedOption(null);
+      setIsCorrect(null);
+    } else {
+      setShowResult(true);
+      const finalScore = score;
+      if (finalScore === quizData.length) {
+        confetti({ particleCount: 150, spread: 70, origin: { y: 0.6 } });
       }
-    }, 1500);
+    }
   };
 
   const resetQuiz = () => {
@@ -41,6 +42,8 @@ export default function QuizModal({ isOpen, onClose, quizData, chapterTitle }) {
     setSelectedOption(null);
     setIsCorrect(null);
   };
+
+  const currentQuizItem = quizData[currentQuestion];
 
   return (
     <AnimatePresence>
@@ -69,16 +72,16 @@ export default function QuizModal({ isOpen, onClose, quizData, chapterTitle }) {
               </button>
             </div>
 
-            <div className="p-8">
+            <div className="p-8 max-h-[80vh] overflow-y-auto">
               {!showResult ? (
                 quizData.length > 0 ? (
                   <div className="space-y-6">
                     <h4 className="text-xl font-bold text-slate-800 leading-tight">
-                      {quizData[currentQuestion].question}
+                      {currentQuizItem.question}
                     </h4>
                     
                     <div className="grid gap-3">
-                      {quizData[currentQuestion].options.map((option, i) => (
+                      {currentQuizItem.options.map((option, i) => (
                         <button
                           key={i}
                           onClick={() => handleOptionClick(i)}
@@ -86,16 +89,46 @@ export default function QuizModal({ isOpen, onClose, quizData, chapterTitle }) {
                           className={`w-full p-4 rounded-2xl text-left font-medium transition-all flex justify-between items-center border-2 ${
                             selectedOption === i 
                               ? (isCorrect ? 'bg-emerald-50 border-emerald-500 text-emerald-700' : 'bg-rose-50 border-rose-500 text-rose-700')
-                              : (selectedOption !== null && i === quizData[currentQuestion].answer ? 'bg-emerald-50 border-emerald-500 text-emerald-700' : 'bg-slate-50 border-slate-100 hover:border-brand-200 text-slate-700')
+                              : (selectedOption !== null && i === currentQuizItem.answer ? 'bg-emerald-50 border-emerald-500 text-emerald-700 font-bold' : 'bg-slate-50 border-slate-100 hover:border-brand-200 text-slate-700')
                           }`}
                         >
                           <span>{option}</span>
                           {selectedOption === i && (
                             isCorrect ? <CheckCircle2 className="text-emerald-500" /> : <XCircle className="text-rose-500" />
                           )}
+                          {selectedOption !== null && i === currentQuizItem.answer && i !== selectedOption && (
+                            <CheckCircle2 className="text-emerald-500 opacity-50" />
+                          )}
                         </button>
                       ))}
                     </div>
+
+                    {/* Instant Feedback & Explanation */}
+                    <AnimatePresence>
+                      {selectedOption !== null && (
+                        <motion.div
+                          initial={{ opacity: 0, y: 10 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          className={`p-5 rounded-2xl border-l-4 ${
+                            isCorrect ? 'bg-emerald-50 border-emerald-500 text-emerald-800' : 'bg-rose-50 border-rose-500 text-rose-800'
+                          }`}
+                        >
+                          <div className="flex items-start gap-3">
+                            <Lightbulb className={isCorrect ? "text-emerald-500 shrink-0" : "text-rose-500 shrink-0"} size={20} />
+                            <div>
+                                <p className="font-bold mb-1">{isCorrect ? '太棒了！答對囉！' : '哎呀，沒關係，老師來教你：'}</p>
+                                <p className="text-sm leading-relaxed">{currentQuizItem.explanation || "這題測驗你的基本觀念，再接再厲！"}</p>
+                            </div>
+                          </div>
+                          <button 
+                            onClick={handleNext}
+                            className="mt-4 w-full py-3 bg-brand-600 text-white rounded-xl font-bold hover:bg-brand-700 transition-shadow shadow-lg shadow-brand-200 flex items-center justify-center gap-2"
+                          >
+                            {currentQuestion < quizData.length - 1 ? '下一題' : '查看結果'} <ArrowRight size={18} />
+                          </button>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
                   </div>
                 ) : (
                   <div className="text-center py-10 space-y-4">
