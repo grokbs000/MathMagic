@@ -47,19 +47,29 @@ export default function NumberLine() {
   };
 
   return (
-    <div className="flex flex-col items-center gap-12 w-full max-w-2xl px-4 py-10">
+    <div className="flex flex-col items-center gap-10 w-full max-w-2xl px-8 py-12 bg-[#FDFBF7] rounded-[3rem] border-4 border-[#5D7B50]/10 shadow-xl relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-32 h-32 bg-[#5D7B50]/5 rounded-full -mr-16 -mt-16" />
+      
+      {/* Title */}
+      <div className="flex items-center gap-3 text-[#5D7B50] font-black mb-2 relative z-10">
+        <div className="p-2 bg-[#5D7B50]/10 rounded-lg">
+          <RotateCcw size={20} className="text-[#5D7B50]" />
+        </div>
+        <h3 className="font-serif text-xl tracking-tight">數線漫步實驗室</h3>
+      </div>
+
       {/* Display */}
-      <div className="text-center space-y-2">
-        <div className="text-5xl font-mono font-bold text-brand-600 bg-brand-50 px-6 py-3 rounded-2xl shadow-inner border border-brand-100">
+      <div className="text-center space-y-3 relative z-10">
+        <div className="text-6xl font-mono font-black text-[#5D7B50] bg-white/60 backdrop-blur-sm px-8 py-4 rounded-2xl shadow-inner border-2 border-[#E6CC88]/30">
           {pointX}
         </div>
-        <div className="h-6 text-slate-400 font-medium">
-          {operation || "在數線上滑動或點擊按鈕探索"}
+        <div className="h-6 text-[#5A6A5C] font-bold text-sm tracking-wide ghibli-text">
+          {operation || "在森林小徑上滑動探索吧！"}
         </div>
       </div>
 
       {/* SVG Canvas */}
-      <div className="relative w-full overflow-visible h-32 flex items-center">
+      <div className="relative w-full overflow-visible h-32 flex items-center z-10">
         <svg 
           ref={svgRef}
           width="100%" height="100%" viewBox={`0 0 ${width} 120`} 
@@ -69,12 +79,12 @@ export default function NumberLine() {
           {/* Main Axis Line */}
           <line 
             x1={margin} y1="60" x2={width - margin} y2="60" 
-            stroke="#cbd5e1" strokeWidth="4" strokeLinecap="round" 
+            stroke="#5D7B50" strokeWidth="4" strokeLinecap="round" strokeOpacity="0.3"
           />
           
           {/* Legend Arrows */}
-          <path d={`M ${width - margin - 5} 50 L ${width - margin + 10} 60 L ${width - margin - 5} 70`} fill="none" stroke="#94a3b8" strokeWidth="2" />
-          <path d={`M ${margin + 5} 50 L ${margin - 10} 60 L ${margin + 5} 70`} fill="none" stroke="#94a3b8" strokeWidth="2" />
+          <path d={`M ${width - margin - 5} 50 L ${width - margin + 10} 60 L ${width - margin - 5} 70`} fill="none" stroke="#5D7B50" strokeWidth="3" strokeLinecap="round" />
+          <path d={`M ${margin + 5} 50 L ${margin - 10} 60 L ${margin + 5} 70`} fill="none" stroke="#5D7B50" strokeWidth="3" strokeLinecap="round" />
 
           {/* Ticks and Labels */}
           {Array.from({ length: 21 }).map((_, i) => {
@@ -84,13 +94,13 @@ export default function NumberLine() {
             return (
               <g key={val}>
                 <line 
-                  x1={x} y1={isMajor ? 48 : 55} x2={x} y2={isMajor ? 72 : 65} 
-                  stroke={val === 0 ? '#334cff' : '#94a3b8'} strokeWidth={val === 0 ? '3' : '1.5'} 
+                  x1={x} y1={isMajor ? 45 : 52} x2={x} y2={isMajor ? 75 : 68} 
+                  stroke={val === 0 ? '#A67C52' : '#5D7B50'} strokeWidth={val === 0 ? '4' : '2'} strokeOpacity={isMajor ? '0.6' : '0.2'}
                 />
                 {isMajor && (
                   <text 
-                    x={x} y="95" textAnchor="middle" 
-                    className={`text-xs font-bold font-mono ${val === 0 ? 'fill-brand-600' : 'fill-slate-400'}`}
+                    x={x} y="105" textAnchor="middle" 
+                    className={`text-sm font-black font-mono ${val === 0 ? 'fill-[#A67C52]' : 'fill-[#5D7B50]/60'}`}
                   >
                     {val}
                   </text>
@@ -105,93 +115,68 @@ export default function NumberLine() {
                 initial={{ pathLength: 0, opacity: 0 }}
                 animate={{ pathLength: 1, opacity: 1 }}
                 transition={{ duration: 0.5 }}
-                d={`M ${valueToPos(pointX)} 60 Q ${(valueToPos(pointX) + valueToPos(targetX))/2} 0 ${valueToPos(targetX)} 60`}
+                d={`M ${valueToPos(pointX)} 60 Q ${(valueToPos(pointX) + valueToPos(targetX))/2} -20 ${valueToPos(targetX)} 60`}
                 fill="none"
-                stroke="#334cff"
-                strokeWidth="2"
-                strokeDasharray="5,5"
+                stroke="#A67C52"
+                strokeWidth="3"
+                strokeDasharray="8,8"
             />
           )}
 
           {/* Point */}
           <motion.g
             animate={{ x: valueToPos(pointX) - valueToPos(0) }}
-            transition={{ type: "spring", stiffness: 500, damping: 30 }}
+            transition={{ type: "spring", stiffness: 400, damping: 25 }}
           >
-            <circle cx={valueToPos(0)} cy="60" r="12" className="fill-brand-600 shadow-xl" />
-            <circle cx={valueToPos(0)} cy="60" r="16" className="fill-brand-600/20" />
+            {/* Wooden Puck Shadow */}
+            <circle cx={valueToPos(0)} cy="68" r="14" className="fill-black/5" />
+            {/* Wooden Puck */}
+            <circle cx={valueToPos(0)} cy="60" r="14" className="fill-[#A67C52]" />
+            <circle cx={valueToPos(0)} cy="60" r="10" className="fill-[#8B6845] opacity-20" />
+            <circle cx={valueToPos(0)} cy="60" r="5" className="fill-white/20" />
             
-            {/* Tooltip on hover */}
-            <g className="pointer-events-none">
-                <rect x={valueToPos(0) - 15} y="25" width="30" height="20" rx="4" className="fill-slate-900" />
-                <text x={valueToPos(0)} y="39" textAnchor="middle" className="fill-white text-[10px] font-bold">{pointX}</text>
-            </g>
+            {/* Marker */}
+            <path d={`M ${valueToPos(0)} 40 L ${valueToPos(0)-6} 30 L ${valueToPos(0)+6} 30 Z`} fill="#A67C52" />
           </motion.g>
         </svg>
       </div>
 
       {/* Controls */}
-      <div className="flex flex-wrap justify-center gap-4">
-        {[1, 2, 5].map(v => (
-          <button 
-            key={v}
-            onClick={() => applyJump(v)}
-            className="flex items-center gap-1 px-4 py-2 bg-emerald-50 text-emerald-700 rounded-lg hover:bg-emerald-100 transition-colors font-bold"
-          >
-            <Plus size={16} /> {v}
-          </button>
-        ))}
-        {[-1, -2, -5].map(v => (
-          <button 
-            key={v}
-            onClick={() => applyJump(v)}
-            className="flex items-center gap-1 px-4 py-2 bg-rose-50 text-rose-700 rounded-lg hover:bg-rose-100 transition-colors font-bold"
-          >
-            <Minus size={16} /> {Math.abs(v)}
-          </button>
-        ))}
-        <button 
-          onClick={reset}
-          className="flex items-center gap-1 px-4 py-2 bg-slate-100 text-slate-600 rounded-lg hover:bg-slate-200 transition-colors font-bold"
-        >
-          <RotateCcw size={16} /> 重置
-        </button>
-      </div>
-
-      {/* Educational Tooltip */}
-      <div className="bg-amber-50 rounded-xl p-4 flex gap-3 border border-amber-100">
-        <div className="text-amber-500"><Info size={20} /></div>
-        <p className="text-sm text-amber-800">
-          <strong>老師的小提醒：</strong> 向右跳動是「加法」，向左跳動是「減法」。在 0 的左邊就是「負數」喔！
-        </p>
-      </div>
-
-      {/* Controls */}
-      <div className="flex flex-col gap-6 w-full">
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          {[1, 2, 5, -1, -2, -5].sort((a,b) => b-a).map(amount => (
+      <div className="flex flex-col gap-6 w-full relative z-10">
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          {[5, 2, 1, -1, -2, -5].map(amount => (
              <button
                 key={amount}
                 onClick={() => applyJump(amount)}
-                className={`py-3 rounded-xl font-bold transition-all active:scale-95 shadow-sm border ${
+                className={`py-4 rounded-2xl font-black text-lg transition-all active:scale-95 shadow-lg flex items-center justify-center gap-1 border-b-4 ${
                     amount > 0 
-                    ? 'bg-blue-50 text-blue-600 border-blue-100 hover:bg-blue-100' 
-                    : 'bg-rose-50 text-rose-600 border-rose-100 hover:bg-rose-100'
+                    ? 'bg-[#5D7B50] text-white border-[#3E5235] hover:bg-[#4A6240]' 
+                    : 'bg-[#A67C52] text-white border-[#8B6845] hover:bg-[#8B6845]'
                 }`}
              >
-                {amount > 0 ? '+' : ''}{amount}
+                {amount > 0 ? <Plus size={20} /> : <Minus size={20} />}
+                {Math.abs(amount)}
              </button>
           ))}
           <button 
             onClick={reset}
-            className="col-span-2 sm:col-span-1 py-3 rounded-xl bg-slate-100 text-slate-600 font-bold border border-slate-200 hover:bg-slate-200 transition-all active:scale-95"
+            className="col-span-2 sm:col-span-1 py-4 rounded-2xl bg-white border-2 border-[#E6CC88] text-[#A67C52] font-black text-lg hover:bg-[#FDFBF7] transition-all active:scale-95 shadow-md flex items-center justify-center gap-2"
           >
-            歸零
+            <RotateCcw size={20} /> 重置
           </button>
         </div>
-        
-        <div className="bg-slate-50 p-4 rounded-xl text-sm text-slate-500 border border-slate-100 italic">
-          <strong>提示：</strong> 您可以直接在數線上拖動圓點，或使用上方的按鈕進行加減運算演示。
+      </div>
+
+      {/* Teacher's Wisdom */}
+      <div className="bg-[#F3E9D2] bg-opacity-80 rounded-[2rem] p-6 flex gap-4 border-2 border-[#E6CC88]/40 shadow-inner w-full relative z-10">
+        <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shrink-0 shadow-sm">
+          <Info size={24} className="text-[#A67C52]" />
+        </div>
+        <div className="space-y-1">
+          <h5 className="font-serif font-black text-[#5A4A32]">老師的小提醒：</h5>
+          <p className="text-sm text-[#5A4A32] font-bold leading-relaxed">
+            向右跳動代表「加法」，像是在森林裡前進；向左跳動代表「減法」，是在往回走。在 0 的左邊，就是我們要認識的神祕「負數」區域喔！
+          </p>
         </div>
       </div>
     </div>

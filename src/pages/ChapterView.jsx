@@ -3,7 +3,6 @@ import { useParams, Navigate } from 'react-router-dom';
 import { PencilLine, Lightbulb, PlayCircle, BookOpen, ArrowLeft, Trophy, Package } from 'lucide-react';
 import curriculum from '../data/curriculum.json';
 import NumberLine from '../components/interactive/NumberLine';
-import BalanceScale from '../components/interactive/BalanceScale';
 import GeometryLab from '../components/interactive/GeometryLab';
 import QuadraticPlotter from '../components/interactive/QuadraticPlotter';
 import CircleInteractive from '../components/interactive/CircleInteractive';
@@ -17,6 +16,7 @@ import RatioInteractive from '../components/interactive/RatioInteractive';
 import InequalityInteractive from '../components/interactive/InequalityInteractive';
 import SimilarityExplorer from '../components/interactive/SimilarityExplorer';
 import ExponentVisualizer from '../components/interactive/ExponentVisualizer';
+import EquationVisualizer from '../components/interactive/EquationVisualizer';
 import QuizModal from '../components/QuizModal';
 import detailedChapters from '../data/chapters.json';
 
@@ -43,12 +43,12 @@ const getChapterContent = (chapterId) => {
       };
     case '7-3':
       return {
-        description: "利用等量公理與移項法則，解決未知數的問題。想像一個正在平衡的天平！",
+        description: "利用等量公理與移項法則，解決未知數的問題。這裡我們要學習如何讓未知數變回自由之身！",
         concepts: [
           { title: "代數式簡記", detail: "了解如何簡化含字母的算式。" },
-          { title: "解方程式", detail: "左加右減、左乘右除的搬家魔法。" }
+          { title: "搬家魔法（移項）", detail: "左加右減、左乘右除的變身規律。" }
         ],
-        interactiveType: 'balance-scale'
+        interactiveType: 'equation-visualizer'
       };
     case '7-4':
       return {
@@ -277,8 +277,8 @@ export default function ChapterView() {
         <div className="min-h-[400px] flex items-center justify-center bg-white/40 rounded-xl border border-white/60 p-4">
           {content.interactiveType === 'number-line' ? (
             <NumberLine />
-          ) : content.interactiveType === 'balance-scale' ? (
-            <BalanceScale />
+          ) : content.interactiveType === 'equation-visualizer' ? (
+            <EquationVisualizer />
           ) : content.interactiveType === 'geometry-lab' ? (
             <GeometryLab />
           ) : content.interactiveType === 'quadratic-plotter' ? (

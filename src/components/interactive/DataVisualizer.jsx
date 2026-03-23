@@ -1,14 +1,14 @@
 import React, { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
-import { RefreshCw, Calculator, BarChart2 } from 'lucide-react';
+import { Info, RefreshCw, BarChart2, Calculator } from 'lucide-react';
 
 export default function DataVisualizer() {
   const [data, setData] = useState([
-    { label: 'A', value: 30, color: '#3b82f6' },
-    { label: 'B', value: 45, color: '#10b981' },
-    { label: 'C', value: 25, color: '#f59e0b' },
-    { label: 'D', value: 60, color: '#ef4444' },
-    { label: 'E', value: 15, color: '#8b5cf6' }
+    { label: '森林', value: 30, color: '#5D7B50' },
+    { label: '湖泊', value: 45, color: '#4B7C8F' },
+    { label: '山丘', value: 25, color: '#A67C52' },
+    { label: '花園', value: 60, color: '#D97706' },
+    { label: '溪流', value: 15, color: '#7E916F' }
   ]);
 
   const updateValue = (index, newVal) => {
@@ -28,72 +28,87 @@ export default function DataVisualizer() {
   }, [data]);
 
   return (
-    <div className="flex flex-col items-center gap-10 w-full max-w-xl p-8 bg-white rounded-3xl shadow-xl border border-slate-100">
-      <div className="flex justify-between items-center w-full">
-        <h3 className="font-bold text-slate-800 flex items-center gap-2">
-          <BarChart2 className="text-brand-500" size={20} />
-          統計分佈實驗室
+    <div className="flex flex-col items-center gap-10 w-full max-w-xl p-10 bg-[#FDFBF7] rounded-[3rem] border-4 border-[#5D7B50]/10 shadow-xl relative overflow-hidden">
+      <div className="absolute top-0 right-0 w-32 h-32 bg-[#5D7B50]/5 rounded-full -mr-16 -mt-16" />
+      
+      <div className="flex justify-between items-center w-full z-10">
+        <h3 className="font-serif font-black text-[#5D7B50] flex items-center gap-2 text-xl">
+          <BarChart2 size={24} />
+          森林普查數據實驗室
         </h3>
         <button 
           onClick={randomize}
-          className="p-2 hover:bg-slate-100 rounded-full transition-colors text-slate-400 hover:text-brand-600"
+          className="p-3 bg-white/60 hover:bg-white rounded-2xl border border-[#E6CC88]/20 transition-all text-[#A67C52] active:scale-90 shadow-sm"
         >
           <RefreshCw size={20} />
         </button>
       </div>
 
       {/* Stats Summary */}
-      <div className="grid grid-cols-2 gap-4 w-full">
-        <div className="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex flex-col items-center">
-          <div className="text-[10px] uppercase font-bold text-slate-400 mb-1">平均值 (Mean)</div>
-          <div className="text-3xl font-black text-slate-800">{stats.mean}</div>
+      <div className="grid grid-cols-2 gap-6 w-full z-10">
+        <div className="bg-white/40 backdrop-blur-sm p-6 rounded-[2rem] border-2 border-[#E6CC88]/20 flex flex-col items-center shadow-inner">
+          <div className="text-[10px] uppercase font-black text-[#5A6A5C] mb-2 tracking-widest">平均值 (Mean)</div>
+          <div className="text-4xl font-mono font-black text-[#5D7B50]">{stats.mean}</div>
         </div>
-        <div className="bg-slate-50 p-4 rounded-2xl border border-slate-100 flex flex-col items-center">
-          <div className="text-[10px] uppercase font-bold text-slate-400 mb-1">中位數 (Median)</div>
-          <div className="text-3xl font-black text-slate-800">{stats.median}</div>
+        <div className="bg-white/40 backdrop-blur-sm p-6 rounded-[2rem] border-2 border-[#E6CC88]/20 flex flex-col items-center shadow-inner">
+          <div className="text-[10px] uppercase font-black text-[#5A6A5C] mb-2 tracking-widest">中位數 (Median)</div>
+          <div className="text-4xl font-mono font-black text-[#A67C52]">{stats.median}</div>
         </div>
       </div>
 
       {/* Chart */}
-      <div className="w-full h-48 flex items-end justify-between px-6 border-b-2 border-slate-100 gap-3">
+      <div className="w-full h-56 flex items-end justify-between px-8 border-b-4 border-[#5D7B50]/10 gap-4 z-10 relative group">
         {data.map((d, i) => (
           <div key={i} className="flex-1 flex flex-col items-center group relative h-full justify-end">
             <motion.div 
               layout
               initial={{ height: 0 }}
               animate={{ height: `${d.value}%` }}
-              className="w-full rounded-t-xl shadow-md relative group-hover:brightness-110 transition-all"
+              className="w-full rounded-t-2xl shadow-lg relative group-hover:brightness-105 transition-all border-x-2 border-t-2 border-[#3E5235]/10"
               style={{ backgroundColor: d.color }}
             >
-              <div className="absolute -top-8 left-0 right-0 text-center text-xs font-bold text-slate-400 opacity-0 group-hover:opacity-100 transition-opacity">
+              <div className="absolute -top-10 left-0 right-0 text-center text-xs font-black text-[#5D7B50] opacity-0 group-hover:opacity-100 transition-opacity bg-white/80 rounded-full py-1 shadow-sm">
                 {d.value}
               </div>
             </motion.div>
-            <span className="mt-3 text-sm font-black text-slate-400">{d.label}</span>
+            <span className="mt-4 text-xs font-black text-[#5A6A5C] uppercase tracking-tighter mb-[-12px]">{d.label}</span>
           </div>
         ))}
       </div>
 
       {/* Controls */}
-      <div className="w-full space-y-4 pt-4 border-t border-slate-50">
-        <div className="text-xs font-bold text-slate-400 uppercase tracking-widest flex items-center gap-2 mb-4">
-          <Calculator size={14} /> 數據調整
+      <div className="w-full space-y-6 pt-6 z-10">
+        <div className="text-[10px] font-black text-[#A67C52] uppercase tracking-[0.2em] flex items-center gap-2 mb-4">
+          <Calculator size={14} /> 手動調整森林資源
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-6">
           {data.map((d, i) => (
-            <div key={i} className="space-y-1">
-              <div className="flex justify-between text-[11px] font-bold text-slate-500">
-                <span>組別 {d.label}</span>
-                <span>{d.value}</span>
+            <div key={i} className="space-y-3">
+              <div className="flex justify-between text-[11px] font-black text-[#5D7B50] uppercase">
+                <span className="font-serif">{d.label}</span>
+                <span className="font-mono text-sm">{d.value}</span>
               </div>
               <input 
                 type="range" min="0" max="100" value={d.value} 
                 onChange={(e) => updateValue(i, parseInt(e.target.value))}
-                className="w-full h-1.5 bg-slate-100 rounded-lg appearance-none cursor-pointer"
+                className="w-full h-2 bg-[#E6CC88]/20 rounded-lg appearance-none cursor-pointer"
                 style={{ accentColor: d.color }}
               />
             </div>
           ))}
+        </div>
+      </div>
+
+      {/* Teacher's Wisdom */}
+      <div className="bg-[#F3E9D2] bg-opacity-80 rounded-[2rem] p-6 flex gap-4 border-2 border-[#E6CC88]/40 shadow-inner w-full relative z-10 text-left">
+        <div className="w-12 h-12 bg-white rounded-2xl flex items-center justify-center shrink-0 shadow-sm">
+          <Info size={24} className="text-[#A67C52]" />
+        </div>
+        <div className="space-y-1">
+          <h5 className="font-serif font-black text-[#5A4A32]">老師的小提醒：</h5>
+          <p className="text-sm text-[#5A4A32] font-bold leading-relaxed">
+            統計是為了解讀大自然的規律。平均值（Mean）代表大家的平衡點，而中位數（Median）則是站在隊伍正中間的那個人。當有極端巨大的數值出現時，中位數通常更具參考價值喔！
+          </p>
         </div>
       </div>
     </div>
